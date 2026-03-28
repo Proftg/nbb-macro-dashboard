@@ -1,0 +1,28 @@
+{
+  "notebook": "02_eda_analysis",
+  "series_disponibles": [
+    "olo_10y",
+    "inflation",
+    "chomage",
+    "pib"
+  ],
+  "shape": [
+    180,
+    4
+  ],
+  "periode_min": "2010-01-01",
+  "periode_max": "2024-12-01",
+  "nan_par_colonne": {
+    "olo_10y": 0,
+    "inflation": 0,
+    "chomage": 0,
+    "pib": 11
+  },
+  "fichiers_produits": [
+    "data/processed/macro_monthly.csv",
+    "data/processed/descriptive_stats.csv",
+    "data/processed/correlation_matrix.png",
+    "data/processed/narrative_bce_cycle.png"
+  ],
+  "prochaine_etape": "03_visualisations.ipynb"
+}
