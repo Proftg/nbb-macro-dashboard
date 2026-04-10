@@ -2,7 +2,7 @@
 
 Dashboard de visualisation des données macroéconomiques belges via l'API SDMX REST de la Banque Nationale de Belgique (NBB).
 
-## Structure du projet
+## Structure du projet : 
 
 ```
 .
